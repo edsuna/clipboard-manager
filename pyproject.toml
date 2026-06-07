@@ -1,0 +1,14 @@
+[project]
+name = "clipboard-manager"
+version = "0.1.0"
+description = "Clipboard history manager for GNOME/X11"
+license = "GPL-3.0-or-later"
+requires-python = ">=3.12"
+dependencies = [
+    "pynput>=1.7",
+    "Pillow>=10.0",
+    "python-xlib>=0.33",
+]
+
+[project.scripts]
+clipboard-manager = "clipboard_manager.app:main"

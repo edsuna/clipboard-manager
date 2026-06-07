@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Clipboard Manager
+Comment=Clipboard history manager with search
+Exec=bash -c 'cd /home/davids/Work/clipboard_manager && .venv/bin/python -m clipboard_manager'
+Path=/home/davids/Work/clipboard_manager
+Icon=edit-paste
+Terminal=false
+Categories=Utility;
+StartupNotify=false
+X-GNOME-Autostart-enabled=true
